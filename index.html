@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>安心生活购物助手</title>
+<meta name="description" content="安心生活购物助手 —— 商品信息查询与展示服务，帮助用户了解商品价格、优惠与活动信息。">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #f5f7f6;
+    color: #1f2a26;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+
+  header { margin-bottom: 36px; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .logo {
+    width: 52px; height: 52px; border-radius: 13px; flex: none;
+    background: linear-gradient(160deg, #1a8a52, #34be70);
+    position: relative;
+  }
+  .logo::before {
+    content: ""; position: absolute; left: 15px; top: 17px;
+    width: 22px; height: 20px; border-radius: 3px;
+    background: #f7f3e8;
+  }
+  .logo::after {
+    content: ""; position: absolute; left: 19px; top: 9px;
+    width: 14px; height: 12px; border: 3px solid #f7f3e8;
+    border-bottom: none; border-radius: 7px 7px 0 0;
+  }
+  h1 { font-size: 23px; margin: 0; letter-spacing: .3px; }
+  .tagline { font-size: 13px; color: #7b8a84; margin-top: 3px; }
+
+  .lead { font-size: 15px; color: #3d4a45; margin: 0 0 28px; }
+
+  .card {
+    background: #fff; border: 1px solid #e4e9e7; border-radius: 14px;
+    padding: 26px 26px 22px; margin-bottom: 18px;
+  }
+  h2 {
+    font-size: 15px; margin: 0 0 12px; color: #12261d;
+    display: flex; align-items: center; gap: 8px;
+  }
+  h2::before {
+    content: ""; width: 3px; height: 14px; border-radius: 2px;
+    background: #2bb673; flex: none;
+  }
+  p { margin: 0 0 10px; font-size: 14.5px; color: #4a5651; }
+  p:last-child { margin-bottom: 0; }
+
+  ul { margin: 6px 0 0; padding-left: 0; list-style: none; }
+  li {
+    font-size: 14.5px; color: #4a5651; padding-left: 20px;
+    position: relative; margin-bottom: 7px;
+  }
+  li::before {
+    content: ""; position: absolute; left: 4px; top: 12px;
+    width: 5px; height: 5px; border-radius: 50%; background: #86c5a6;
+  }
+
+  .kv { display: flex; gap: 12px; font-size: 14px; margin-bottom: 8px; }
+  .kv .k { color: #8b9791; min-width: 72px; }
+  .kv .v { color: #3d4a45; }
+
+  footer {
+    margin-top: 34px; padding-top: 18px; border-top: 1px solid #e4e9e7;
+    font-size: 12.5px; color: #98a49f; text-align: center;
+  }
+  a { color: #1a8a52; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">
+      <div class="logo"></div>
+      <div>
+        <h1>安心生活购物助手</h1>
+        <div class="tagline">商品信息查询与展示服务</div>
+      </div>
+    </div>
+  </header>
+
+  <p class="lead">
+    为用户提供商品信息查询与展示服务，帮助用户在购物前了解商品的价格、优惠与活动信息，辅助做出更合适的购物决策。
+  </p>
+
+  <div class="card">
+    <h2>产品说明</h2>
+    <p>
+      安心生活购物助手是一款面向日常购物的信息查询工具。用户输入商品名称或商品链接后，
+      工具会整理并展示该商品在不同购物平台的公开信息，包括商品标题、规格、售价、
+      可参与的优惠活动及商品页面入口，方便用户在同一界面内浏览和比较。
+    </p>
+    <p>
+      本工具仅展示平台公开的商品信息，不代用户下单，不涉及支付与交易环节，
+      不改变商品在平台上的实际价格与权益。
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>主要功能</h2>
+    <ul>
+      <li>按商品名称或链接查询商品信息</li>
+      <li>按平台分类展示商品价格与店铺信息</li>
+      <li>展示商品当前可参与的公开优惠活动</li>
+      <li>提供商品页面地址，便于用户前往平台查看详情</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>产品形态</h2>
+    <p>
+      本产品以微信小程序形式提供，同时正在申请接入各电商平台的开放接口。
+      网页版本目前仅用于展示产品介绍，暂未开放完整功能。
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>关于数据</h2>
+    <p>
+      商品价格、库存、优惠活动等信息均由对应平台提供并以其页面实际显示为准，
+      可能因用户账号、地区、时间不同而存在差异。本工具不对信息的完整性与时效性作出承诺。
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>隐私与信息保护</h2>
+    <p>
+      本工具不收集用户的账号密码、支付信息与身份证件信息。
+      用户主动输入的商品名称与链接仅用于当次查询，不用于其他用途，
+      除法律法规另有规定外，不会向第三方提供。
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>联系与反馈</h2>
+    <div class="kv"><span class="k">产品名称</span><span class="v">安心生活购物助手</span></div>
+    <div class="kv"><span class="k">反馈渠道</span><span class="v">小程序内「意见反馈」入口</span></div>
+    <div class="kv"><span class="k">响应时间</span><span class="v">工作日 3 个工作日内回复</span></div>
+  </div>
+
+  <footer>
+    安心生活购物助手 · 商品信息查询与展示服务
+  </footer>
+
+</div>
+</body>
+</html>
